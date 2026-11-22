@@ -54,9 +54,8 @@ def cabecera(titulo, desc, ruta, raiz, schema="", indexar=True):
 <meta property="og:image" content="{DOM}/img/compartir.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="{raiz}fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{raiz}css/fuentes.css">
 <link rel="stylesheet" href="{raiz}css/styles.css">
 <script src="{raiz}js/cookies.js"></script>
 {schema}</head>
@@ -224,13 +223,14 @@ def tarjeta(slug, titulo, texto, img, alt):
             </div>
           </a>"""
 
-portada = cabecera("Jardinería, poda y tala en Zaragoza | " + MARCA,
+portada = cabecera("Jardinería y poda en Zaragoza | " + MARCA,
     "Mantenimiento de jardines, riego, poda, tala, destoconado y desbroce de fincas en Zaragoza y alrededores. Nos ocupamos de todo, desde los permisos hasta la retirada de los restos.",
     "", "", SCHEMA) + f"""
   <section id="inicio" class="hero">
     <div class="container hero-inner">
       <div class="hero-text">
-        <h1>Su jardín, sus árboles y su finca, en buenas manos</h1>
+        <h1>Jardinería, poda y riego en Zaragoza</h1>
+        <p class="hero-lema">Su jardín, sus árboles y su finca, en buenas manos.</p>
         <p class="hero-sub">Jardinería, riego, poda, tala y desbroce en Zaragoza y alrededores, para chalets, comunidades y fincas rústicas. Nos ocupamos de todo: desde pedir los permisos hasta llevarnos los restos.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="{WA}" target="_blank" rel="noopener">Pedir presupuesto por WhatsApp</a>
@@ -375,7 +375,7 @@ paginas = {
      ("¿Se llevan los restos?", "Sí. Al terminar recogemos hojas, ramas y césped cortado y nos los llevamos."),
      ("¿Trabajan para comunidades de vecinos?", "Sí, tanto para chalets particulares como para zonas verdes de comunidades y urbanizaciones.")]),
 "riego-automatico": pagina_servicio("riego-automatico",
-    "Riego automático en Zaragoza: instalación y reparación",
+    "Riego automático en Zaragoza",
     "Instalación, reparación y puesta a punto de riego automático en jardines de Zaragoza: aspersores, goteo, electroválvulas y programadores. Arreglamos fugas y averías.",
     "Riego automático en Zaragoza",
     "Instalamos riego automático en jardines nuevos o ya hechos, y reparamos el que tiene: fugas, aspersores rotos, electroválvulas que no abren o programadores que fallan.",

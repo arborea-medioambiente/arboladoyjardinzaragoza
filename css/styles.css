@@ -488,3 +488,6 @@ a { color: var(--verde-700); }
   .cards-5 { grid-template-columns: 1fr; }
   .cards-5 > :nth-child(n) { grid-column: auto; }
 }
+
+/* Frase de la portada, debajo del titular */
+.hero-lema { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; color: var(--verde-700); margin: -6px 0 14px; }
