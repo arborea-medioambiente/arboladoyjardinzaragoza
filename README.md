@@ -14,6 +14,8 @@ Se publica con GitHub Pages desde la rama `main` (dominio en `CNAME`).
 | `img/fotos/` | Fotos en WebP, cada una en dos tamaños (1200 y 600 px), sin datos GPS. Unas son reales y otras, ilustrativas hechas con IA |
 | `img/compartir.jpg` | La foto que enseñan WhatsApp y las redes al pegar el enlace |
 | `herramientas/generar_paginas.py` | Genera todas las páginas con la misma cabecera y pie, y también `sitemap.xml`, `robots.txt` y `llms.txt` |
+| `herramientas/avisar_buscadores.py` | Avisa a Bing (IndexNow) de las páginas del sitemap. Lanzarlo después de cada publicación. La clave es el `.txt` de 32 letras de la raíz: no borrarlo |
+| `fonts/`, `css/fuentes.css` | Letras Inter y Quicksand, alojadas en la propia web |
 | `herramientas/preparar_fotos.py` | Convierte fotos nuevas al formato de la web |
 | `llms.txt` | Resumen de la web en texto llano para los asistentes de IA |
 
